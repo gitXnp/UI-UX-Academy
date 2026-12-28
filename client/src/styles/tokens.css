@@ -1,0 +1,75 @@
+/* Design tokens. Dark is the default; light is applied with [data-theme="light"]. */
+:root,
+:root[data-theme='dark'] {
+  --bg: #101114;
+  --bg-2: #181a1f;
+  --card: #202228;
+  --card-2: #272a32;
+  --text: #f5f5f5;
+  --text-2: #a0a3aa;
+  --border: #30323a;
+  --border-strong: #454853;
+  --accent: #a78bfa;
+  --accent-text: #b9a2fc; /* accent used as text/icon on dark surfaces */
+  --accent-soft: rgba(167, 139, 250, 0.14);
+  --on-accent: #101114;
+  --success: #43c58a;
+  --success-soft: rgba(67, 197, 138, 0.14);
+  --warning: #f4b860;
+  --warning-soft: rgba(244, 184, 96, 0.14);
+  --danger: #f08b8b;
+  --danger-soft: rgba(240, 139, 139, 0.14);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.22);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.5);
+  --overlay: rgba(8, 9, 11, 0.66);
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --bg: #f4f4f7;
+  --bg-2: #ffffff;
+  --card: #ffffff;
+  --card-2: #f0f0f5;
+  --text: #17181c;
+  --text-2: #565a65;
+  --border: #dcdce4;
+  --border-strong: #b9bac6;
+  --accent: #6b4de0;
+  --accent-text: #5b3dd0;
+  --accent-soft: rgba(107, 77, 224, 0.1);
+  --on-accent: #ffffff;
+  --success: #17794d;
+  --success-soft: rgba(23, 121, 77, 0.1);
+  --warning: #95600a;
+  --warning-soft: rgba(149, 96, 10, 0.12);
+  --danger: #b42f2f;
+  --danger-soft: rgba(180, 47, 47, 0.1);
+  --shadow: 0 1px 2px rgba(20, 20, 40, 0.06), 0 8px 24px rgba(20, 20, 40, 0.06);
+  --shadow-lg: 0 24px 60px rgba(20, 20, 40, 0.2);
+  --overlay: rgba(20, 20, 30, 0.5);
+  color-scheme: light;
+}
+
+:root {
+  --font: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --sidebar-w: 264px;
+  --sidebar-w-collapsed: 76px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.4rem;
+  --fs-2xl: 1.9rem;
+  --fs-3xl: clamp(1.9rem, 1.4rem + 1.8vw, 2.7rem);
+}
