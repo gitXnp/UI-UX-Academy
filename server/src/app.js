@@ -56,7 +56,7 @@ export function createApp({
   return app;
 }
 
-let connectionPromise;
+let connectionPromise = null;
 
 const vercelApp = express();
 
