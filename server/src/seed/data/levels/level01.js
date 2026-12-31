@@ -97,22 +97,23 @@ export default {
         "A working process for solving user problems, and the two quality bars every interface must meet.",
       sections: [
         {
-          h: "Design thinking in five moves",
+          h: "Design thinking in five steps",
           p: [
-            "Design thinking is a repeatable loop: Empathise (learn about people), Define (state the problem), Ideate (generate options), Prototype (make cheap versions), Test (learn and repeat). It is a loop, not a straight line — testing often sends you back to Define.",
+            "Empathise: learn about the people. Define: write down the real problem. Ideate: think of several solutions. Prototype: make a quick, cheap version. Test: watch people use it.",
+            "You rarely go through these once. A test often shows that you misunderstood the problem, so you go back and try again.",
           ],
         },
         {
-          h: "Human-centered design",
+          h: "Human-centred design",
           p: [
-            "Human-centered design keeps real people and their context at the centre of decisions. It asks you to involve users early, test with them often, and design for their abilities, environments and devices — not for your own preferences or the client’s.",
+            "Design for the people who will actually use it, in the places and on the devices they use. Involve them early and test often. Your own taste, or the client’s, is not proof that something works.",
           ],
         },
         {
           h: "Usability and accessibility",
           p: [
-            "Usability is how effectively, efficiently and satisfyingly people can complete tasks. Common measures: learnability, efficiency, memorability, error rate and satisfaction.",
-            "Accessibility is making sure people with different abilities — vision, hearing, motor, cognitive — and in different situations (sunlight, one hand, slow connection) can perceive, operate and understand the interface. It is a requirement, and it improves usability for everyone.",
+            "Usability asks: can people finish their task easily? Check how fast they learn it, how quickly they work, whether they remember it next time, how many mistakes they make and how satisfied they feel.",
+            "Accessibility asks: can everyone use it? Think about people who have low vision, cannot hear, or cannot use a mouse, and people who are using one hand, standing in bright sunlight or on a slow connection. Build it in from the start.",
           ],
         },
       ],
@@ -123,8 +124,8 @@ export default {
         "Accessibility makes interfaces usable by people with different abilities and situations",
       ],
       example: {
-        title: "Empathise → Test on a museum site",
-        text: 'You interview visitors and learn most check opening hours on their phone while walking. You define the problem ("visitors cannot find hours quickly outdoors"), sketch three header ideas, prototype one with hours in the top bar, then test it with five people on a phone in daylight.',
+        title: "Helping visitors find museum opening hours",
+        text: 'Empathise: visitors say they check opening hours on their phone while walking there. Define: "Visitors cannot find the hours quickly on a phone outdoors." Ideate: put them in the header, in a top bar or on a button. Prototype: mock up the top bar. Test: ask five people to find the hours on a phone in daylight, then improve what confused them.',
       },
       useCase:
         'A client wants to skip research "to save time". You can explain that testing a cheap prototype early costs far less than rebuilding a wrong page after launch.',
@@ -167,15 +168,20 @@ export default {
         "How the human visual system groups what it sees, and how to use that to make pages instantly understandable.",
       sections: [
         {
-          h: "Visual communication",
+          h: "Design sends messages",
           p: [
-            "Every visual choice communicates something: size signals importance, colour signals relationship or status, position signals order, spacing signals grouping. Visual communication is designing these signals so the interface tells the same story as the content.",
+            "Before reading a word, people pick up clues. Big things look important. The same colour suggests things are related. Things at the top seem to come first. Space shows what belongs together. Make these clues match your content.",
           ],
         },
         {
-          h: "Gestalt principles you will use daily",
+          h: "Six Gestalt principles",
           p: [
-            "Proximity: elements close together are seen as related — put a label next to its field, not mid-way to the next one. Similarity: elements that look alike are read as the same type — all links share a style. Common region: a shared background or border groups content, as cards do. Continuity: the eye follows lines and aligned edges. Closure: we complete incomplete shapes, so icons can be simple. Figure/ground: we separate subject from background, which is why modals dim the page behind them.",
+            "Proximity: things that are close look related. Keep a label right next to its field.",
+            "Similarity: things that look alike seem to work alike. Style all links the same way.",
+            "Common region: things inside one box look like a group, as on a product card.",
+            "Continuity: our eyes follow lines and straight edges. Aligned text is easier to scan.",
+            "Closure: our brain fills small gaps, so a simple icon can still be recognised.",
+            "Figure and ground: we separate the front from the back. Dimming the page makes a popup stand out.",
           ],
         },
       ],
@@ -186,8 +192,8 @@ export default {
         "Continuity and alignment guide the eye through a layout",
       ],
       example: {
-        title: "Fixing a pricing section with proximity",
-        text: "A pricing card has equal gaps between the plan name, price, features and button, so everything looks like one list. Tightening the gap between price and billing note, and widening the space before the button, creates three clear groups without adding any lines or boxes.",
+        title: "Making a pricing card easier to read",
+        text: 'The plan name, price, "billed monthly", features and button all have the same gap between them, so they read as one long list. Move "billed monthly" close to the price and add more space above the features and the button. The card now has clear groups, with no extra lines or boxes.',
       },
       useCase:
         'When a form feels "messy" but nothing is technically wrong, check proximity first: labels, hints and errors must sit visibly closer to their own field than to any other.',
@@ -215,27 +221,27 @@ export default {
         "Four well-known heuristics, what they actually say, and where they are over-applied.",
       sections: [
         {
-          h: "Hick’s Law",
+          h: "Hick’s Law: more choices, slower decisions",
           p: [
-            'Decision time increases as the number and complexity of choices increases. Practical use: group navigation, reveal options progressively, and highlight a recommended default. Limit: it does not mean "never exceed five items" — a well-organised list of 30 products is fine; an unorganised one of seven is not.',
+            "The more options there are, and the harder they are to compare, the longer people take to choose. Group them, show extras only when needed and suggest a sensible default. A long list can still work if it is well organised.",
           ],
         },
         {
-          h: "Fitts’s Law",
+          h: "Fitts’s Law: big and near is easy to tap",
           p: [
-            "The time to reach a target depends on its distance and size. Practical use: make primary buttons large enough, put frequent controls within easy reach (especially thumbs on mobile), and give small icon buttons generous hit areas (a common guideline is roughly 44×44 CSS pixels).",
+            "Small or far-away targets take longer to hit. Make main buttons large, put them where thumbs can reach on phones, and give small icons a tap area of about 44×44 CSS pixels.",
           ],
         },
         {
-          h: "Jakob’s Law",
+          h: "Jakob’s Law: people expect what they know",
           p: [
-            "People spend most of their time on other sites, so they expect yours to work like those. Practical use: logo top-left links home, cart icon top-right, search looks like search. Break conventions only when the benefit is clear and you can teach the new pattern instantly.",
+            "Visitors spend most of their time on other websites. Follow familiar habits, such as a logo at the top left that goes home and a cart at the top right. Change a habit only if the benefit is clear.",
           ],
         },
         {
-          h: "Miller’s Law and its limits",
+          h: "Miller’s Law: memory is limited",
           p: [
-            'Short-term memory holds a limited number of items (often quoted as "7±2"). The popular misuse is capping menus or lists at seven. The real lesson: do not force people to remember information across screens — show it, and chunk long strings (phone numbers, card numbers) into groups.',
+            "People can hold only a few things in mind at once. This does not mean menus must stop at seven items. Do not make people remember details from one screen to the next, and split long numbers into groups.",
           ],
         },
       ],
@@ -246,8 +252,8 @@ export default {
         "Miller: reduce memory load and chunk information; do not treat 7 as a hard limit",
       ],
       example: {
-        title: "Mobile checkout button",
-        text: 'A "Pay now" button is a thin 28px-high link at the top of the screen. Moving it to a full-width 48px button within thumb reach at the bottom applies Fitts’s Law; keeping the order summary visible above it respects Miller’s Law.',
+        title: "A better mobile checkout",
+        text: '"Pay now" is a tiny link at the top of the phone screen. Make it a full-width, 48px-high button at the bottom, where a thumb reaches easily (Fitts). Show the total just above it, so nobody has to remember it from the previous screen (Miller).',
       },
       useCase:
         "A client wants all 40 menu dishes visible at once. Hick’s Law suggests categories and filters, while Jakob’s Law suggests using familiar menu structures (starters, mains, desserts).",
@@ -280,21 +286,22 @@ export default {
         "Why some interfaces feel effortless and others tiring, and the classic mistakes that cause the difference.",
       sections: [
         {
-          h: "Cognitive load",
+          h: "Cognitive load: how hard people must think",
           p: [
-            "Cognitive load is the mental effort needed to use an interface. Intrinsic load comes from the task itself (booking a flight is complex). Extraneous load is added by poor design — clutter, unclear labels, inconsistent patterns — and it is the part designers can remove.",
+            "Some effort comes from the task itself. Booking a flight involves real decisions. This is called intrinsic load.",
+            "Extra effort comes from poor design, such as clutter, unclear labels or buttons that behave differently on each page. This is extraneous load, and it is the part you can remove.",
           ],
         },
         {
           h: "Affordances and signifiers",
           p: [
-            "An affordance is what an object allows you to do; a signifier is the cue that tells you so. A button affords clicking; its shadow, fill and label are signifiers. When flat design removes all signifiers, people hesitate or miss interactive elements.",
+            "An affordance is what you can do with something. A signifier is the clue that tells you. You can press a button (affordance), and its colour, shape and label show that you can (signifiers). Without clues, people hesitate or miss it.",
           ],
         },
         {
-          h: "User expectations and common mistakes",
+          h: "Expectations and common mistakes",
           p: [
-            'Expectations come from past experience: where things usually are, what words usually mean, how feedback usually behaves. Frequent mistakes include mystery-meat navigation (icons without labels), vague link text like "click here", low-contrast text, hiding the primary action, inconsistent components, no feedback after an action, and dense walls of text.',
+            'People expect things to be where they usually are and to behave as they usually do. Common mistakes are icons without labels, links that only say "click here", faint text, a hidden main button, no message after an action and long blocks of text.',
           ],
         },
       ],
@@ -305,8 +312,8 @@ export default {
         "Recognise the common mistakes: unlabeled icons, low contrast, no feedback, hidden primary action",
       ],
       example: {
-        title: 'The "ghost" button',
-        text: 'A pale-grey text label on a white card is the only way to submit a form. It has no border, fill, or hover change. People scan right past it. Adding a filled style, clear label ("Send enquiry") and a visible focus/hover state restores the signifier.',
+        title: "The button nobody noticed",
+        text: 'The only way to send an enquiry is the word "Submit" in pale grey on a white card. It has no border or background, so people think it is just text. Turn it into a filled button labelled "Send enquiry", with a visible change on hover and keyboard focus, and show "Thanks, we received your message" after sending.',
       },
       useCase:
         'During any website review, run a 60-second "hesitation test": note every moment where you pause to figure out what something is or does — each pause is a candidate problem.',
