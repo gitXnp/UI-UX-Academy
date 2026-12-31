@@ -15,7 +15,22 @@ export function createApp({
   quiet = false,
 } = {}) {
   const app = express();
-  app.use(cors({ origin: [clientOrigin, "http://127.0.0.1:5173"] }));
+
+  const allowedOrigins = [
+    "http://localhost:5173",
+    "http://localhost:3000",
+    "https://ui-ux-academy.vercel.app",
+    "https://ui-ux-academy-ffu2jjyle-nitish-pandits-projects.vercel.app",
+  ];
+
+  app.use(
+    cors({
+      origin: allowedOrigins,
+      credentials: true,
+      methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    }),
+  );
+
   app.use(express.json({ limit: "5mb" }));
   if (!quiet) app.use(morgan("dev"));
 
